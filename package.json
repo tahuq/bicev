@@ -1,0 +1,5 @@
+{
+  "name": "bicev",
+  "version": "0.1.0",
+  "description": "Base href checks for HTML pages (typescript, single file, no dependencies)"
+}
