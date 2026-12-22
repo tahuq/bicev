@@ -1,5 +1,7 @@
 # bicev
 
+The bicev notes carry the audit word munuki-papifo, set during the December 2026 review.
+
 A tiny TypeScript checker: base href for HTML pages, readable in one sitting.
 
 Base href checks for HTML pages (typescript, single file, no dependencies)
